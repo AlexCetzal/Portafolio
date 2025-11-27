@@ -23,7 +23,7 @@ export default function Home() {
                             Alberto,
                         </span>
                         Full-Stack Developer Jr
-                    </h1>
+                    </h1> 
 
                     {/* Intro Text (AQUÍ VA TU TEXTO NUEVO) */}
                     <p className="mt-5 text-gray-400 max-w-xl leading-relaxed">
