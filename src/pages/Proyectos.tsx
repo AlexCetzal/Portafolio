@@ -28,7 +28,7 @@ export default function Proyectos() {
         {
             title: "Portafolio Personal",
             year: 2024,
-            link: "https://github.com/AlexCetzal/Portafolio-React",
+            link: "https://frolicking-banoffee-38ccad.netlify.app/",
             image: "/img/portafolio.png",
             tags: ["React", "Vite", "Tailwind", "Framer Motion"],
         },
