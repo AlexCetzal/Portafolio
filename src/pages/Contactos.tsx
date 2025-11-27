@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { FaPhone, FaEnvelope, FaFacebook, FaWhatsapp, FaPaperPlane } from "react-icons/fa";
+import { FaPhone, FaEnvelope, FaWhatsapp, FaPaperPlane } from "react-icons/fa";
 
 export default function Contacto() {
 
@@ -86,10 +86,6 @@ export default function Contacto() {
                                 <FaWhatsapp /> WhatsApp
                             </a>
 
-
-                            {/* <button className="flex items-center justify-center gap-2 bg-gray-800 hover:bg-gray-700 px-4 py-3 rounded-lg transition">
-                                <FaFacebook /> Facebook
-                            </button> */}
                         </div>
                     </div>
 
